@@ -1,0 +1,21 @@
+{
+  "supabase": {
+    "url": "https://ciuqkrpvqulgzukkwgxx.supabase.co",
+    "apiKey": "sb_publishable__fJGGhjX5e7MuO2fgS9VZw_k904dje8"
+  },
+  "links": [
+    {
+      "url": "https://shopee.vn/voucher/details?evcode=TUVUQVBBUklHREpVTDIyMzE%3D&from_source=voucher-wallet&promotionId=1469956564488192&signature=d745f43d0ed17abcf9cd2b2890ff2580f89f8b4df71a0880bcbed48342a30963",
+      "type": "INS"
+    },
+    {
+      "url": "https://shopee.vn/voucher/details?evcode=METAPARJUL222631&from_source=voucher-wallet&promotionId=1469956539191296&signature=442239eaf43eb040cc61d5bf4ee61f003ad7caf57e5fdc6665c2122c97d7ce83",
+      "type": "FB-22"
+    },
+    {
+      "url": "https://shopee.vn/voucher/details?evcode=METAPAR3VHLJUL1331&from_source=voucher-wallet&promotionId=1462164351520768&signature=50b15afa8fa892166606da9d2f46f25118605b93ee035e24d697b3bdb3547d57",
+      "type": "FB-25"
+    }
+
+  ]
+}

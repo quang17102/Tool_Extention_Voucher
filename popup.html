@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<title>Shopee Voucher Watcher</title>
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Shopee Voucher Watcher</h1>
+
+    <p class="hint">
+      Danh sách link và cấu hình Supabase được nạp tự động từ file
+      <code>voucher-config.json</code> trong thư mục extension. Sửa file đó rồi
+      bấm "Nạp lại từ file" hoặc chờ chu kỳ quét tiếp theo để áp dụng.
+    </p>
+
+    <div class="row">
+      <label for="interval">Mỗi</label>
+      <input id="interval" type="number" min="1" step="1" value="5" />
+      <label for="interval">phút quét lại toàn bộ danh sách</label>
+    </div>
+
+    <div class="row buttons">
+      <button id="btnStart" class="primary">Bắt đầu</button>
+      <button id="btnStop">Dừng</button>
+      <button id="btnCheckNow">Kiểm tra ngay</button>
+      <button id="btnReload">Nạp lại từ file</button>
+    </div>
+
+    <div class="status" id="status">Đang dừng</div>
+
+    <table id="results">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Voucher</th>
+          <th>Type</th>
+          <th>% Đã dùng</th>
+          <th>Trạng thái</th>
+          <th>Cập nhật lúc</th>
+        </tr>
+      </thead>
+      <tbody id="resultsBody"></tbody>
+    </table>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

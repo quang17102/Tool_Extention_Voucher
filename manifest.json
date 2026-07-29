@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Shopee Voucher Watcher",
+  "version": "1.0.0",
+  "description": "Theo dõi phần trăm đã dùng (percentage_used) của danh sách voucher Shopee, tự động chuyển sang link tiếp theo mỗi X phút.",
+  "permissions": ["storage", "alarms", "tabs"],
+  "host_permissions": ["https://shopee.vn/*", "https://*.supabase.co/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Shopee Voucher Watcher"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://shopee.vn/*"],
+      "js": ["content-main.js"],
+      "world": "MAIN",
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://shopee.vn/*"],
+      "js": ["content-bridge.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
